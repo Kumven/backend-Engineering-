@@ -1,0 +1,12 @@
+{
+  "name": "into-backend",
+  "version": "1.0.0",
+  "description": "Sucessful RESTful Api and CRUDE operation",
+  "license": "ISC",
+  "author": "Kumven",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
